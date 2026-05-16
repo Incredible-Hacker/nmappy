@@ -1,0 +1,14 @@
+{
+  "llm": {
+    "provider": "",
+    "api_key": "",
+    "model": "",
+    "base_url": ""
+  },
+  "app": {
+    "enable_offline_mode": true,
+    "default_target": "",
+    "log_scans": true,
+    "targets": []
+  }
+}
